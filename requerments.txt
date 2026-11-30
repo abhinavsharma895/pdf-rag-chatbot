@@ -1,0 +1,12 @@
+streamlit
+python-dotenv
+langchain-core
+langchain-google-genai
+langchain-chroma
+langchain-text-splitters
+langchain-community
+rank-bm25
+pypdf
+python-docx
+requests
+beautifulsoup4
